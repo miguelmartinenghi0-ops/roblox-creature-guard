@@ -1,0 +1,12 @@
+local Guard = require(script.Parent:WaitForChild("CreatureGuard"))
+local function check(gap,distance,time,expected)
+    assert(Guard.step("Chase",gap,distance,32,time,15)==expected,expected)
+end
+check(9,0,1,"Chase")
+check(3,20,1,"Caught")
+check(4,32,1,"Escaped")
+check(3,32,1,"Caught")
+check(nil,nil,1,"Reset")
+check(5,16,15,"Reset")
+check(5,32,15,"Escaped")
+print("CreatureGuard: 7 checks passed")

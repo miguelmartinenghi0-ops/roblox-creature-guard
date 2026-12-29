@@ -1,0 +1,2 @@
+# Contributing
+Open an issue describing your Studio version, device, arena settings, steps, expected result and actual result. Remove personal data. For changes, fork the repo, edit src, test both arenas and describe the results in your pull request. Never submit credentials or private place files. Useful first tasks include testing mobile prompts and documenting multiplayer edge cases. To refresh the model, update the three scripts in Studio and save their parent folder as CreatureGuard.rbxmx.
